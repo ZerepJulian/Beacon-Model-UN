@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+  <title>BMUN 2027 | Beacon High School Model UN</title>
+  <meta
+    name="description"
+    content="Official BMUN 2027 website for Beacon High School Model UN at 522 West 44th Street, NYC."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img src="logo.png" alt="BMUN logo" class="loader-logo" />
+      <h2>BMUN 2027</h2>
+      <p>Beacon High School Model UN</p>
+      <div class="loader-bar">
+        <span class="loader-progress"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-grid"></div>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="BMUN logo" class="logo-image" />
+        <div class="logo-copy">
+          <span class="logo-title">BMUN 2027</span>
+          <span class="logo-subtitle">Beacon High School Model UN</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#conference">2027 Conference</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#committees">Committees</a>
+        <a href="#registration">Registration</a>
+        <a href="#team">Team</a>
+        <a href="#more">More</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Beacon High School Model UN</p>
+          <h1>
+            BMUN 2027
+            <span class="gradient-text">A premier high school conference in NYC</span>
+          </h1>
+          <p class="hero-text">
+            Welcome to BMUN 2027, Beacon High School’s flagship Model UN conference.
+            Join delegates for a day of diplomacy, strategy, public speaking, and
+            global problem-solving at <strong>522 West 44th Street, NYC</strong>.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#registration" class="btn btn-primary">Register Now</a>
+            <a href="#conference" class="btn btn-secondary">Explore the Conference</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-card glass">
+              <span class="highlight-label">Hosted By</span>
+              <strong>Beacon High School</strong>
+            </div>
+            <div class="highlight-card glass">
+              <span class="highlight-label">Location</span>
+              <strong>522 West 44th Street, NYC</strong>
+            </div>
+            <div class="highlight-card glass">
+              <span class="highlight-label">Conference Year</span>
+              <strong>2027</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal reveal-delay">
+          <div class="hero-card glass">
+            <div class="hero-card-top">
+              <img src="logo.png" alt="BMUN logo" class="hero-logo" />
+              <div>
+                <p class="mini-label">Official Event</p>
+                <h2>BMUN 2027</h2>
+              </div>
+            </div>
+
+            <div class="countdown-block">
+              <p class="mini-label">Countdown to Conference Day</p>
+              <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                  <span id="days">00</span>
+                  <small>Days</small>
+                </div>
+                <div class="countdown-item">
+                  <span id="hours">00</span>
+                  <small>Hours</small>
+                </div>
+                <div class="countdown-item">
+                  <span id="minutes">00</span>
+                  <small>Minutes</small>
+                </div>
+                <div class="countdown-item">
+                  <span id="seconds">00</span>
+                  <small>Seconds</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span>Theme</span>
+              <strong>Leadership, Dialogue, Action</strong>
+            </div>
+            <div class="info-row">
+              <span>Address</span>
+              <strong>522 West 44th Street, NYC</strong>
+            </div>
+            <div class="info-row">
+              <span>Experience Levels</span>
+              <strong>Beginner to Advanced</strong>
+            </div>
+
+            <a href="#registration" class="btn btn-primary full-width">Save Your Spot</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conference">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">2027 Conference</p>
+          <h2>Professional, polished, and built to stand out.</h2>
+          <p>
+            BMUN 2027 is designed to feel ambitious and welcoming at the same time:
+            strong committees, a clean conference experience, and a memorable day in New York City.
+          </p>
+        </div>
+
+        <div class="card-grid three">
+          <article class="info-card glass-soft reveal tilt-card">
+            <div class="card-number">01</div>
+            <h3>NYC Location</h3>
+            <p>
+              Hosted at Beacon High School, BMUN 2027 takes place at
+              <strong>522 West 44th Street, NYC</strong>.
+            </p>
+          </article>
+
+          <article class="info-card glass-soft reveal tilt-card">
+            <div class="card-number">02</div>
+            <h3>Competitive Debate</h3>
+            <p>
+              Delegates can expect thoughtful committee design, active caucusing,
+              negotiation, and high-quality public speaking opportunities.
+            </p>
+          </article>
+
+          <article class="info-card glass-soft reveal tilt-card">
+            <div class="card-number">03</div>
+            <h3>Memorable Experience</h3>
+            <p>
+              From opening ceremonies to awards, BMUN aims to deliver a conference
+              experience that feels sharp, energetic, and truly professional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="schedule">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Schedule</p>
+          <h2>Live conference day schedule</h2>
+          <p>
+            This section highlights the conference timeline and automatically marks the
+            currently active block when the conference day arrives.
+          </p>
+        </div>
+
+        <div class="schedule-top reveal">
+          <div class="status-pill" id="scheduleStatus">Upcoming</div>
+          <p class="schedule-note" id="scheduleNote">
+            BMUN 2027 schedule preview
+          </p>
+        </div>
+
+        <div class="schedule-list" id="scheduleList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="committees">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Committees</p>
+          <h2>Sample BMUN 2027 committees</h2>
+          <p>
+            A balanced set of beginner, intermediate, advanced, and crisis-style experiences.
+          </p>
+        </div>
+
+        <div class="card-grid three committee-grid">
+          <article class="committee-card reveal">
+            <span class="committee-tag">Advanced</span>
+            <h3>UN Security Council</h3>
+            <p>High-level diplomacy, sanctions, conflict, peacekeeping, and urgent response.</p>
+          </article>
+
+          <article class="committee-card reveal">
+            <span class="committee-tag">Beginner-Friendly</span>
+            <h3>World Health Organization</h3>
+            <p>Global health equity, preparedness, vaccine access, and public health strategy.</p>
+          </article>
+
+          <article class="committee-card reveal">
+            <span class="committee-tag">Intermediate</span>
+            <h3>UNHCR</h3>
+            <p>Refugees, migration systems, humanitarian aid, and international coordination.</p>
+          </article>
+
+          <article class="committee-card reveal">
+            <span class="committee-tag">Intermediate</span>
+            <h3>ECOSOC</h3>
+            <p>Development, sustainability, trade, poverty reduction, and global cooperation.</p>
+          </article>
+
+          <article class="committee-card reveal">
+            <span class="committee-tag">Crisis</span>
+            <h3>Historical Crisis</h3>
+            <p>Fast-moving updates, directives, strategic choices, and immersive problem-solving.</p>
+          </article>
+
+          <article class="committee-card reveal">
+            <span class="committee-tag">Specialized</span>
+            <h3>Special Committee</h3>
+            <p>Focused agendas, creative formats, and a distinctive conference-room experience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="registration">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Registration</p>
+          <h2>Register for BMUN 2027</h2>
+          <p>
+            This form supports a real Google Sheets workflow using Google Apps Script.
+            Until you connect it, it still works in demo mode.
+          </p>
+        </div>
+
+        <div class="registration-layout">
+          <div class="registration-side glass-soft reveal">
+            <h3>Why attend BMUN?</h3>
+            <ul class="feature-list">
+              <li>Strong committees for every level</li>
+              <li>Beautiful and central NYC location</li>
+              <li>Opportunities for awards and growth</li>
+              <li>A polished conference atmosphere</li>
+              <li>Leadership, diplomacy, and public speaking</li>
+            </ul>
+
+            <div class="reg-mini-box">
+              <span class="mini-label">Tip</span>
+              <p>
+                Once you connect Google Sheets, each submission will save automatically.
+              </p>
+            </div>
+          </div>
+
+          <form class="registration-form glass-soft reveal reveal-delay" id="registrationForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="school">School</label>
+                <input type="text" id="school" name="school" placeholder="Your school" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="name@email.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="experience">Experience</label>
+                <select id="experience" name="experience" required>
+                  <option value="">Select level</option>
+                  <option value="Beginner">Beginner</option>
+                  <option value="Intermediate">Intermediate</option>
+                  <option value="Advanced">Advanced</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="committee">Preferred Committee</label>
+                <select id="committee" name="committee" required>
+                  <option value="">Choose a committee</option>
+                  <option value="UN Security Council">UN Security Council</option>
+                  <option value="World Health Organization">World Health Organization</option>
+                  <option value="UNHCR">UNHCR</option>
+                  <option value="ECOSOC">ECOSOC</option>
+                  <option value="Historical Crisis">Historical Crisis</option>
+                  <option value="Special Committee">Special Committee</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="role">Registration Type</label>
+                <select id="role" name="role" required>
+                  <option value="">Choose one</option>
+                  <option value="Delegate">Delegate</option>
+                  <option value="Head Delegate">Head Delegate</option>
+                  <option value="Independent Delegate">Independent Delegate</option>
+                  <option value="Faculty Advisor">Faculty Advisor</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Questions or Notes</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Dietary needs, accessibility, questions, etc."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width" id="submitBtn">
+              Submit Registration
+            </button>
+            <p class="form-message" id="formMessage"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Our Team</p>
+          <h2>Officer team</h2>
+          <p>
+            These are polished placeholder cards ready for your real officers and real photos later.
+          </p>
+        </div>
+
+        <div class="team-grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="more">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">More</p>
+          <h2>Contact and additional information</h2>
+          <p>
+            Everything important in one place for delegates, schools, and advisors.
+          </p>
+        </div>
+
+        <div class="card-grid two">
+          <article class="info-card glass-soft reveal tilt-card">
+            <h3>Conference Info</h3>
+            <p><strong>Name:</strong> BMUN 2027</p>
+            <p><strong>Host:</strong> Beacon High School Model UN</p>
+            <p><strong>Address:</strong> 522 West 44th Street, NYC</p>
+            <p><strong>Email:</strong> bmun@beaconhs.org</p>
+            <p><strong>Instagram:</strong> @bmun2027</p>
+          </article>
+
+          <article class="info-card glass-soft reveal tilt-card">
+            <h3>Opportunities</h3>
+            <p>
+              BMUN welcomes school delegations, volunteers, faculty advisors,
+              and future partnerships with other schools and student organizations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <strong>BMUN 2027</strong>
+        <p>Beacon High School Model UN</p>
+      </div>
+
+      <a href="#top" class="footer-link">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
